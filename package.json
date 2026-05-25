@@ -1,0 +1,30 @@
+{
+  "name": "incubyte-parabank-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated sign-up and sign-in flow for ParaBank using Playwright, Cucumber (BDD) and the Page Object Model.",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cross-env HEADED=true cucumber-js",
+    "test:report": "cucumber-js --format html:reports/cucumber-report.html --format summary",
+    "postinstall": "playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "pom",
+    "parabank",
+    "incubyte"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.1",
+    "@playwright/test": "^1.47.2",
+    "@types/node": "^22.7.4",
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2"
+  }
+}
