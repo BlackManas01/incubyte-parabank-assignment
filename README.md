@@ -68,6 +68,13 @@ npm run test:headed
 
 A Cucumber HTML report is written to `reports/cucumber-report.html` after every run.
 
+### Video + screenshots
+
+Every scenario records a `.webm` video to `reports/videos/` (named
+`PASSED_<scenario>_<timestamp>.webm` or `FAILED_...`). Failed scenarios also drop
+a full-page screenshot in `reports/screenshots/`. Both folders are git-ignored —
+they're build outputs, kept around for proof-of-execution / debugging.
+
 ## What a successful run looks like
 
 ```
